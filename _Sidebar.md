@@ -1,0 +1,3 @@
+# SMR
+
+[About/home](home)
