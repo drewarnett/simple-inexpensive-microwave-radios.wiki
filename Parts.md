@@ -1,0 +1,148 @@
+# Parts
+
+## RF
+
+### RTL-SDR
+
+These were originally designed for DVB-T reception, but can be used as a
+generic RX front end for SDR.  Use with your compute device and favorite SDR
+software for a ~25 to 1700 MHz RX.  Quite fun for the money.  Biggest drawback
+is no front end filter.
+
+This page on the RTL-SDR Blog is a great place to find out more about this
+hardware.  And they conveniently have produce an improved modified version that
+they sell.  See [HERE](https://www.rtl-sdr.com/about-rtl-sdr/).  Bonus:
+they've documented all sorts of fun things you can do with these nifty little
+RXs.
+
+We have used the original, designed for TV, versions.  (price check:  ~$15 via
+Amazon spring 2022)  Biggest drawback is the initial frequency error.  I
+measured two samples at 52 ppm and 59 ppm error.  (Initial frequency error
+means tuning dial error.)  Usually easy to calibrate the error in SDR software.
+(I've used an ATSC broadcast TV pilot.)
+
+These also come with a right angle MCX jack, a short MCX to
+[Belling-Lee connector](https://en.wikipedia.org/wiki/Belling-Lee_connector)
+cable lead, and a simple whip antenna with the Belling-Lee on the end.
+I successfully substituted a vertical SMA jack on the PCB of one, but the board
+design didn't make that the greatest or easiest rework.
+
+We have moved on and are using the RTL-Blog V3 RTL-SDRs.  (price check:  $30
+via Amazon spring 2022)
+
+Use the cheap ones if you are on a tight budget, or for the learning
+experience.  Otherwise, go for the RTL-SDR Blog ones.
+
+### LNBs
+
+Satellite TV LNBs have a horn, an LNA, and will conveniently mix 10368 MHz
+amateur radio signals down to 618 MHz where an RTL-SDR can do the rest.
+
+We have used the Avenger LNBs.  The downside is initial frequency error and
+stability.  (price check:  TODO, was ~$10)  (Stability means having to chase
+signals around the band with the tuning knob.)
+
+An improved option today is the Othernet LNB.  These have better initial
+frequency error and stability.  (TODO:  try out the notes we have that explain
+how to re-calibrate the Othernet LNB frequency.)  (price check:  TODO, was
+about $30)
+
+### ADF4350 module
+
+![ADF4350 module](files/images/ADF4350-board-top.jpg)
+
+Originally, we used these with Aruinos for for an LO source for transverters.
+See our notes detailing the assembly
+[HERE](files/SDMG-group-build-LO-June-2018-DRAFT-30JUN2018.pdf).
+
+Needs to be driven by a microcontroller.  Example software for transverter LO
+use or for our simple microwave TXs documented here may be found at
+[adf4350-examples](https://github.com/drewarnett/adf4350-examples).
+
+### 1296 bandpass filters
+
+These [23 cm filters](https://www.w6pql.com/23cm_filters.htm) per W6PQL look
+interesting.
+
+N6IZW bought some Mini-Circuits
+[LFCN-1525+](https://www.minicircuits.com/WebStore/dashboard.html?model=LFCN-1525%2B)
+low pass filters from ebay seller caloutlet (CA) installed on a board with SMA
+jacks.  (price check:  $13 2022-05)  (Search for `Mini-Circuits LFCN/HFCN
+Filter Evaluation Board Assembly ~ You choose model PN`.  Select the
+appropriate Mini-Circuits model number.)  Shown below.
+
+![1296 filter](files/images/1296-filter.jpg)
+
+## Antennas
+
+### 1296
+
+The whip that comes with the TV versions of RTL-SDR work for RX.
+
+A ground plane or dipole works.
+
+The WA5VJB
+["cheap" yagi](https://www.wa5vjb.com/yagi-pdf/cheapyagi.pdf)
+is excellent and an easy build.  Provides a useful
+amount of gain.  [TODO:  look up my performance measurement notes.]
+
+TODO:  try the 3 element 1296 PCB yagi WA5VJB sells.
+
+We've tried some PCB Vivaldi antennas.
+
+This band is common enough to have a lot of commercial antenna offerings.
+
+### 10 GHz
+
+The satellite TV LNB has an antenna built in.  Sufficient for anything less
+than DX.  TODO:  add a lens or dish to the satellite TV LNB for more gain.  (I
+think N6IZW has done that before.)
+
+For TX, a coax-to-waveguide transition is an open-ended waveguide antenna which
+is good for about 5 or 6 dBi.
+
+A sheet metal horn can provide useful gain.
+
+Dish antennas provide a lot of gain.
+
+WA5VJB sells Vivaldi and log periodic PCB antennas.
+
+## Microcontrollers
+
+Use what works.  Tell us what you've tried.
+
+### Arduino
+
+We started with Arduino, because it's easy for folks who are not experts in
+embedded systems.  N6IZW found a nifty Arduino Uno clone that has a jumper
+to select 3.3 V in addition to the Uno's customary 5 V I/O.  3.3 V is perfect
+for the ADF4350 boards.
+
+![Uno clone](files/images/Uno-clone-3p3_5_top.jpg)
+
+Originally, we used these with the ADF4350 module for an LO source for
+transverters.
+
+### Pi Pico
+
+$4 and in stock.  3.3 V I/O.  N6IZW has tried it with a still-in-development
+Arduino IDE backend for Pi Pico.  I intend to try it with native MicroPython.
+
+## Compute devices
+
+Laptops.
+
+TODO:  look into tablets.  Portability and price can be attractive.
+
+## Software
+
+TODO:  try out:
+
+* fldigi
+* wsjtx
+* feldhell
+* gnuradio
+
+I've been using gqrx on linux.  Included with distributions and easy to use.
+
+N6IZW has been using SDR# on MS-Windows.
