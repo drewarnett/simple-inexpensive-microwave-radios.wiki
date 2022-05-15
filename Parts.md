@@ -15,6 +15,10 @@ they sell.  See [HERE](https://www.rtl-sdr.com/about-rtl-sdr/).  Bonus:
 they've documented all sorts of fun things you can do with these nifty little
 RXs.
 
+![RTL-SDR blog V3 top](images/files/RTL-SDR-blog-v3-top.jpg)
+
+![RTL-SDR blog V3 bottom](images/files/RTL-SDR-blog-v3-bottom.jpg)
+
 We have used the original, designed for TV, versions.  (price check:  ~$15 via
 Amazon spring 2022)  Biggest drawback is the initial frequency error.  I
 measured two samples at 52 ppm and 59 ppm error.  (Initial frequency error
@@ -24,8 +28,15 @@ means tuning dial error.)  Usually easy to calibrate the error in SDR software.
 These also come with a right angle MCX jack, a short MCX to
 [Belling-Lee connector](https://en.wikipedia.org/wiki/Belling-Lee_connector)
 cable lead, and a simple whip antenna with the Belling-Lee on the end.
+
+![RTL-SDR MCX BL cable](files/images/RTL-SDR-MCX-BL.jpg)
+
 I successfully substituted a vertical SMA jack on the PCB of one, but the board
 design didn't make that the greatest or easiest rework.
+
+![basic RTL-SDR top](files/images/RTL-SDR-basic-top.jpg)
+
+![basic RTL-SDR bottom](files/images/RTL-SDR-basic-bottom.jpg)
 
 We have moved on and are using the RTL-Blog V3 RTL-SDRs.  (price check:  $30
 via Amazon spring 2022)
@@ -80,6 +91,9 @@ appropriate Mini-Circuits model number.)  Shown below.
 The whip that comes with the TV versions of RTL-SDR work for RX.
 
 A ground plane or dipole works.
+
+For horizontal polarized omnidirectional antennas, W1GHZ describes a tuned
+turnstile antenna and WA5VJB sells PCB big wheel antennas.
 
 The WA5VJB
 ["cheap" yagi](https://www.wa5vjb.com/yagi-pdf/cheapyagi.pdf)
