@@ -146,7 +146,12 @@ Arduino IDE backend for Pi Pico.  I intend to try it with native MicroPython.
 
 Laptops.
 
+Desktops.
+
 TODO:  look into tablets.  Portability and price can be attractive.
+
+N6IZW has used a 4th gen Kindle Fire HD 7" with the SDR Touch application with
+an OTG cable with an RTL-SDR.
 
 ## Software
 
