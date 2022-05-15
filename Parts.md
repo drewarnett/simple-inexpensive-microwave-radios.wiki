@@ -154,8 +154,8 @@ TODO:  try out:
 
 * fldigi
 * wsjtx
-* feldhell
-* gnuradio
+* Hellscheiber
+* GNU Radio
 
 I've been using gqrx on linux.  Included with distributions and easy to use.
 
