@@ -1,1 +1,1 @@
-## Simple, Inexpensive Microwave Amateur Radios
+## Simple Inexpensive Microwave Amateur Radios

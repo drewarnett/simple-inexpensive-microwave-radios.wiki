@@ -1,4 +1,4 @@
-# SMR
+# SIMR
 
 [About/home](home)
 

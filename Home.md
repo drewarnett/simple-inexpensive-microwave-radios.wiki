@@ -1,4 +1,4 @@
-# Simple, Inexpensive Microwave Amateur Radios
+# Simple Inexpensive Microwave Amateur Radios
 
 This website will contain notes on some simple, inexpensive radios for the
 microwave amateur bands.
