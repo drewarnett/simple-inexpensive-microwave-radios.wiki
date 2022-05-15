@@ -137,6 +137,9 @@ for the ADF4350 boards.
 Originally, we used these with the ADF4350 module for an LO source for
 transverters.
 
+N6IZW purchased `Prototype PCB for Arduino UNO R3 Shield Board DIY Breadboard`
+from eBay, item number 221937627684.
+
 ### Pi Pico
 
 $4 and in stock.  3.3 V I/O.  N6IZW has tried it with a still-in-development
