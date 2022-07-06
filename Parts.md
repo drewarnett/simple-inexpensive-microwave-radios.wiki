@@ -47,16 +47,33 @@ experience.  Otherwise, go for the RTL-SDR Blog ones.
 ### LNBs
 
 Satellite TV LNBs have a horn, an LNA, and will conveniently mix 10368 MHz
-amateur radio signals down to 618 MHz where an RTL-SDR can do the rest.
+amateur radio signals down to 618 MHz where an RTL-SDR can do the rest.  The
+search phrase appears to be "universal Ku LNB".
 
-We have used the Avenger LNBs.  The downside is initial frequency error and
-stability.  (price check:  TODO, was ~$10)  (Stability means having to chase
-signals around the band with the tuning knob.)
+We have used the Avenger LNB part number PLL321S-2.  This looks like the
+[current version](https://www.amazon.com/Avenger-Universal-KSC321S-2-DMS-International/dp/B010EIMN9S).
+(price check:  2022-06-01 $18, similar units appear for around $10 to $20)
 
-An improved option today is the Othernet LNB.  These have better initial
-frequency error and stability.  (TODO:  try out the notes we have that explain
-how to re-calibrate the Othernet LNB frequency.)  (price check:  TODO, was
-about $30)
+The downside is initial frequency error and stability.  (Stability means having
+to chase signals around the band with the tuning knob.)  (TODO:  get some
+stability numbers)
+
+![Avenger LNB](files/images/Avenger-LNB-PLL321S-2.jpg)
+
+This universal Ku band LNB works quite well at 10 GHz.  It has a 9.75 GHz LO
+when powered at 12 or 13.8 V.  It is V polarized by default.  (Can be switched
+to H polarization by sending an extra low frequency control signal.)
+
+An improved option today is the
+[Bullseye LNB](https://othernet.is/products/bullseye-10-khz-ultra-high-stability-universal-lnb).
+(price check:  2022-06-01 $30 on ebay) These have better initial frequency
+error and stability.  (TODO:  get numbers)  We have also seen notes that
+explain how to re-calibrate the LO.  (TODO: try out Bullseye re-calibration)
+
+![Bullseye LNB](files/images/Bullseye-LNB-BE01.jpg)
+
+The Bullseye LNB has a second connector.  This is an output with it's 25 MHz
+internal frequency reference.  There may be interesting uses for this.
 
 ### ADF4350 module
 
