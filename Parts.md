@@ -101,6 +101,25 @@ appropriate Mini-Circuits model number.)  Shown below.
 
 ![1296 filter](files/images/1296-filter.jpg)
 
+## Bias tees
+
+A bias tee is used to inject or pick off DC power from a coaxial cable.
+Internally it consists of a DC blocking capacitor and an RF choke.  Given how
+simple these are, probably best to pick one with the connectors you need.  It
+is simple enough to DIY.
+
+Searching for these can require interesting search terms like "power inserter".
+
+We have used PCT Store's
+[PCT-MPI-1G](https://www.pctstore.com/Amplifier-Power-Inserter-RF-amplifier-PCT-MPI-1G-p/pctmpi1g.htm).  (price check:  2022-01-06 $4 direct + shipping, $15 on
+Amazon, similar units starting at around $10)
+
+We are trying to document reproducible builds.  This is one item you might
+have already in your junkbox.  I found an old VDSL splitter that passed
+frequencies greater than 10 MHz to one port and less than 10 MHz to another
+port.  A quick check with a DMM found that it would work just fine as a bias
+tee for the frequencies of interest (~600 MHz).
+
 ## Antennas
 
 ### 1296
