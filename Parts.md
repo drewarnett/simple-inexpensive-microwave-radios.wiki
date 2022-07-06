@@ -87,6 +87,9 @@ Needs to be driven by a microcontroller.  Example software for transverter LO
 use or for our simple microwave TXs documented here may be found at
 [adf4350-examples](https://github.com/drewarnett/adf4350-examples).
 
+Search for "ADF4350" in the usual places.  Same module appears to be sold by
+many vendors.  (price check:  2022-06-01 $25 on Amazon)
+
 ### 1296 bandpass filters
 
 These [23 cm filters](https://www.w6pql.com/23cm_filters.htm) per W6PQL look
