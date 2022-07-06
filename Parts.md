@@ -15,9 +15,9 @@ they sell.  See [HERE](https://www.rtl-sdr.com/about-rtl-sdr/).  Bonus:
 they've documented all sorts of fun things you can do with these nifty little
 RXs.
 
-![RTL-SDR blog V3 top](images/files/RTL-SDR-blog-v3-top.jpg)
+![RTL-SDR blog V3 top](files/images/RTL-SDR-blog-v3-top.jpg)
 
-![RTL-SDR blog V3 bottom](images/files/RTL-SDR-blog-v3-bottom.jpg)
+![RTL-SDR blog V3 bottom](files/images/RTL-SDR-blog-v3-bottom.jpg)
 
 We have used the original, designed for TV, versions.  (price check:  ~$15 via
 Amazon spring 2022)  Biggest drawback is the initial frequency error.  I
