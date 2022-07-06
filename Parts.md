@@ -104,7 +104,7 @@ appropriate Mini-Circuits model number.)  Shown below.
 
 ![1296 filter](files/images/1296-filter.jpg)
 
-## Bias tees
+### Bias tees
 
 A bias tee is used to inject or pick off DC power from a coaxial cable.
 Internally it consists of a DC blocking capacitor and an RF choke.  Given how
@@ -127,6 +127,18 @@ tee for the frequencies of interest (~600 MHz).
 
 Yes, the RTL-SDR has an internal bias tee that can be turned on to supply power
 to an LNA.  Unfortunately, it's not suitable for the LNBs.
+
+### Coaxial adapters and miscellaneous
+
+Here in San Diego, we have a fantastic local retailer
+[We-Supply](https://we-supply.com) that carries many useful things including
+a surprising variety of coaxial adapters.
+
+Coaxial adapters, gender changers, cable assemblies, and even coax to banana
+adapters can be found from many suppliers.  If you are doing radio, you should
+have or should soon find your preferred supplier(s).  Check with your local
+or the online microwave community if you need help finding a source.  Sometimes
+your local community can supply you with extra bits and pieces.
 
 ## Antennas
 
