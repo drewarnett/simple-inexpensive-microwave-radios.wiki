@@ -114,11 +114,16 @@ We have used PCT Store's
 [PCT-MPI-1G](https://www.pctstore.com/Amplifier-Power-Inserter-RF-amplifier-PCT-MPI-1G-p/pctmpi1g.htm).  (price check:  2022-01-06 $4 direct + shipping, $15 on
 Amazon, similar units starting at around $10)
 
+![bias tee PCT-MPI-1G](files/images/bias-tee-PCT-MPI-1G.jpg)
+
 We are trying to document reproducible builds.  This is one item you might
 have already in your junkbox.  I found an old VDSL splitter that passed
 frequencies greater than 10 MHz to one port and less than 10 MHz to another
 port.  A quick check with a DMM found that it would work just fine as a bias
 tee for the frequencies of interest (~600 MHz).
+
+Yes, the RTL-SDR has an internal bias tee that can be turned on to supply power
+to an LNA.  Unfortunately, it's not suitable for the LNBs.
 
 ## Antennas
 
