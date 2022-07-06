@@ -67,8 +67,10 @@ to H polarization by sending an extra low frequency control signal.)
 An improved option today is the
 [Bullseye LNB](https://othernet.is/products/bullseye-10-khz-ultra-high-stability-universal-lnb).
 (price check:  2022-06-01 $30 on ebay) These have better initial frequency
-error and stability.  (TODO:  get numbers)  We have also seen notes that
-explain how to re-calibrate the LO.  (TODO: try out Bullseye re-calibration)
+error and stability.  (TODO:  get numbers)  This LNB can be recalibrated.
+See notes [here](https://github.com/g4eml/Bullseye-Calibrator).  N6IZW
+breadboarded one of these, and SDMG members brought their Bullseyes to
+recalibrate.
 
 ![Bullseye LNB](files/images/Bullseye-LNB-BE01.jpg)
 
