@@ -10,7 +10,7 @@ There are 28 amateur bands in the U.S. plus everything north of 275 GHz.
 
 Useful to consider band plans (ARRL band plan for example) and regional
 frequency coordination.  (For us, [SCRRBA](http://www.scrrba.org), Southern
-California Repeater and Remote Base Association)
+California Repeater and Remote Base Association.)
 
 ### 1.2 GHz
 
