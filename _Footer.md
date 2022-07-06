@@ -1,3 +1,2 @@
-*Simple, Inexpensive Microwave Radios* for amateur radio.
-
-n7da
+[*Simple, Inexpensive Microwave Radios*](https://github.com/drewarnett/simple-inexpensive-microwave-radios/wiki)
+for amateur radio -- n7da
